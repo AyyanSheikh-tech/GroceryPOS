@@ -18,7 +18,7 @@ namespace GroceryPOS.DAL
                 {
                     string f = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "connection.txt");
                     _cs = File.Exists(f) ? File.ReadAllText(f).Trim()
-                        : @"Server=(localdb)\ProjectModels;Database=GroceryPOS;Integrated Security=True;Connect Timeout=30;";
+                        : @"Server=(localdb)\MSSQLLocalDB;Database=GroceryPOS;Integrated Security=True;Connect Timeout=60;";
                 }
                 return _cs;
             }
